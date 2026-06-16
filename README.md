@@ -31,7 +31,7 @@
 >   - - Implemented Row-Level Security (RLS) for multi-department data access governance
 >     - - Predictive DAX models for discharge trend and resource utilization forecasting
 >      
->       - 📄 [View Healthcare Analysis Report](./healthcare-analysis/HEALTHCARE_ANALYSIS.pdf)
+>       - 📄 [View Healthcare Analysis Report](./HEALTHCARE%20ANALYSIS.pdf)
 >      
 >       - ---
 >
